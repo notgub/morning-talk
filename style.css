@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&display=swap');
+
 :root {
   --night: #14100D;
   --night-2: #1E1814;
@@ -6,14 +8,14 @@
   --gold: #D4AF6A;
   --gold-deep: #A9843F;
   --red: #C0563F;
-  --serif: 'Noto Serif Thai', Georgia, serif;
+  --serif: 'Charm', serif;
 }
 
 /* ---------- base ---------- */
 .slidev-layout {
   background: var(--night);
   color: var(--cream);
-  font-family: 'Anuphan', Tahoma, sans-serif;
+  font-family: 'Charm', Tahoma, sans-serif;
   padding: 0 !important;
   position: relative;
   overflow: hidden;
@@ -24,13 +26,11 @@
 .bg {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover;
-  animation: kenburns 16s ease-out both;
 }
 .bg-blur {
   position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px);
   object-fit: cover; filter: blur(28px) brightness(.35) saturate(.9);
 }
-@keyframes kenburns { from { transform: scale(1.14); } to { transform: scale(1); } }
 
 .shade-l { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,16,13,.96) 0%, rgba(20,16,13,.78) 34%, rgba(20,16,13,0) 68%); }
 .shade-b { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(20,16,13,.95) 0%, rgba(20,16,13,.55) 38%, rgba(20,16,13,0) 70%); }
@@ -49,8 +49,8 @@
 /* ---------- type ---------- */
 .txt { position: absolute; display: flex; flex-direction: column; gap: 14px; }
 .kicker { font-size: 15px; font-weight: 600; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; }
-.mega { font-family: var(--serif); font-size: 104px; font-weight: 700; line-height: 1.15; color: var(--cream); text-shadow: 0 8px 40px rgba(0,0,0,.55); }
-.big { font-family: var(--serif); font-size: 64px; font-weight: 700; line-height: 1.2; color: var(--cream); text-shadow: 0 6px 30px rgba(0,0,0,.5); }
+.mega { font-family: var(--serif); font-size: 104px; font-weight: 700; line-height: 1.3; color: var(--cream); text-shadow: 0 8px 40px rgba(0,0,0,.55); }
+.big { font-family: var(--serif); font-size: 64px; font-weight: 700; line-height: 1.4; color: var(--cream); text-shadow: 0 6px 30px rgba(0,0,0,.5); }
 .gold { color: var(--gold); }
 .lead { font-size: 22px; line-height: 1.6; color: var(--soft); }
 .small { font-size: 16px; line-height: 1.6; color: var(--soft); }
@@ -78,13 +78,13 @@
 
 .stat { display: flex; align-items: flex-end; gap: 12px; }
 .stat .n { font-family: var(--serif); font-size: 168px; font-weight: 700; line-height: .95; color: var(--gold); text-shadow: 0 10px 50px rgba(212,175,106,.25); }
-.stat .u { font-family: var(--serif); font-size: 34px; font-weight: 600; line-height: 1.6; color: var(--cream); }
+.stat .u { font-family: var(--serif); font-size: 34px; font-weight: 700; line-height: 1.6; color: var(--cream); }
 
 .versus { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .versus .side { padding: 24px 26px; border-radius: 16px; background: rgba(30,24,20,.6); border: 1px solid rgba(255,255,255,.08); backdrop-filter: blur(12px); }
 .versus .side.hl { border-color: rgba(212,175,106,.6); box-shadow: 0 0 60px rgba(212,175,106,.12); }
 .versus .k { font-size: 15px; letter-spacing: 2px; color: var(--gold); font-weight: 600; margin-bottom: 6px; }
-.versus .v { font-family: var(--serif); font-size: 30px; font-weight: 600; line-height: 1.35; color: var(--cream); }
+.versus .v { font-family: var(--serif); font-size: 30px; font-weight: 700; line-height: 1.6; color: var(--cream); }
 .versus .s { font-size: 17px; color: var(--soft); margin-top: 6px; }
 
 /* ---------- entry animations (replay every time a slide is shown) ---------- */
@@ -98,6 +98,7 @@
 [data-d="150"] { --d: 150; } [data-d="200"] { --d: 200; } [data-d="250"] { --d: 250; }
 [data-d="300"] { --d: 300; } [data-d="400"] { --d: 400; } [data-d="450"] { --d: 450; }
 [data-d="550"] { --d: 550; } [data-d="700"] { --d: 700; } [data-d="750"] { --d: 750; }
+[data-d="900"] { --d: 900; } [data-d="1100"] { --d: 1100; }
 @keyframes flyR { from { opacity: 0; transform: perspective(1400px) translateX(180px) rotateY(55deg); } }
 @keyframes flyL { from { opacity: 0; transform: perspective(1400px) translateX(-180px) rotateY(-55deg); } }
 @keyframes flipUp { from { opacity: 0; transform: perspective(800px) translateY(60px) rotateX(55deg); } }
@@ -122,3 +123,40 @@
 /* v-click reveal: rise + unblur instead of plain fade */
 .slidev-vclick-target { transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1), filter .6s ease; }
 .slidev-vclick-hidden { opacity: 0 !important; transform: translateY(18px); filter: blur(4px); }
+
+/* ---------- short bullets under each keyword ---------- */
+.bullets { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.bullets li { position: relative; padding-left: 24px; font-size: 27px; line-height: 1.5; color: var(--soft); text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+.bullets li::before { content: ''; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 10px rgba(212,175,106,.6); }
+
+/* ---------- glide: smooth right-to-left slide ---------- */
+.glide-enter-active, .glide-leave-active,
+.glide-back-enter-active, .glide-back-leave-active { transition: transform .85s cubic-bezier(.65,0,.35,1), opacity .85s ease; }
+.glide-enter-from { transform: translateX(100%); }
+.glide-leave-to { transform: translateX(-100%); opacity: .4; }
+.glide-back-enter-from { transform: translateX(-100%); }
+.glide-back-leave-to { transform: translateX(100%); opacity: .4; }
+/* the default theme puts square markers on every li; keep only the gold dot */
+.slidev-layout .bullets, .slidev-layout .bullets li { list-style: none; margin-left: 0; }
+.slidev-layout .bullets li::marker { content: ''; }
+
+/* ---------- floating picture: no frame, lifted off the blurred wall ---------- */
+.tframe { position: relative; display: inline-block; padding: 0; background: none; border: 0; box-shadow: none; }
+.tframe.card3d { border-radius: 14px; box-shadow: none; }
+.tframe img {
+  display: block; object-fit: cover; border-radius: 14px;
+  box-shadow:
+    0 60px 110px rgba(0,0,0,.72),
+    0 24px 44px rgba(0,0,0,.45),
+    0 0 70px rgba(212,175,106,.12),
+    0 0 0 1px rgba(255,255,255,.10);
+}
+
+/* ---------- image credit (bottom-right, small) ---------- */
+.credit {
+  position: absolute; right: 22px; bottom: 14px; z-index: 5;
+  font-family: Tahoma, sans-serif; font-size: 12px; line-height: 1.4;
+  color: rgba(245,238,225,.55); text-shadow: 0 1px 6px rgba(0,0,0,.8);
+}
+.credit a { color: inherit; text-decoration: none; border-bottom: 1px dotted rgba(245,238,225,.4); }
+.credit a:hover { color: var(--gold); }
