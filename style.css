@@ -37,15 +37,6 @@
 .shade-r { position: absolute; inset: 0; background: linear-gradient(270deg, rgba(20,16,13,.96) 0%, rgba(20,16,13,.75) 36%, rgba(20,16,13,0) 70%); }
 .vignette { position: absolute; inset: 0; box-shadow: inset 0 0 220px rgba(0,0,0,.75); pointer-events: none; }
 
-/* ---------- 3D cards ---------- */
-.card3d {
-  display: block; object-fit: cover; border-radius: 14px;
-  transform: perspective(1400px) rotateY(var(--ry, -16deg)) rotateX(var(--rx, 5deg)) rotateZ(var(--rz, 0deg));
-  box-shadow: 0 50px 90px rgba(0,0,0,.6), 0 18px 30px rgba(0,0,0,.35), 0 0 0 1px rgba(255,255,255,.08);
-  transform-style: preserve-3d;
-}
-.glow { box-shadow: 0 50px 90px rgba(0,0,0,.6), 0 0 80px rgba(212,175,106,.18), 0 0 0 1px rgba(212,175,106,.35); }
-
 /* ---------- type ---------- */
 .txt { position: absolute; display: flex; flex-direction: column; gap: 14px; }
 .kicker { font-size: 15px; font-weight: 600; letter-spacing: 3px; color: var(--gold); text-transform: uppercase; }
@@ -87,25 +78,6 @@
 .versus .v { font-family: var(--serif); font-size: 30px; font-weight: 700; line-height: 1.6; color: var(--cream); }
 .versus .s { font-size: 17px; color: var(--soft); margin-top: 6px; }
 
-/* ---------- entry animations (replay every time a slide is shown) ---------- */
-[data-a] { animation-duration: 1.2s; animation-timing-function: cubic-bezier(.2,.7,.2,1); animation-fill-mode: both; animation-delay: calc(var(--d, 0) * 1ms + 250ms); }
-[data-a="flyR"] { animation-name: flyR; }
-[data-a="flyL"] { animation-name: flyL; }
-[data-a="flipUp"] { animation-name: flipUp; animation-duration: .9s; }
-[data-a="zoomIn"] { animation-name: zoomIn; }
-[data-a="rise"] { animation-name: rise; animation-duration: .9s; }
-[data-a="fade"] { animation-name: fade; animation-duration: .8s; }
-[data-d="150"] { --d: 150; } [data-d="200"] { --d: 200; } [data-d="250"] { --d: 250; }
-[data-d="300"] { --d: 300; } [data-d="400"] { --d: 400; } [data-d="450"] { --d: 450; }
-[data-d="550"] { --d: 550; } [data-d="700"] { --d: 700; } [data-d="750"] { --d: 750; }
-[data-d="900"] { --d: 900; } [data-d="1100"] { --d: 1100; }
-@keyframes flyR { from { opacity: 0; transform: perspective(1400px) translateX(180px) rotateY(55deg); } }
-@keyframes flyL { from { opacity: 0; transform: perspective(1400px) translateX(-180px) rotateY(-55deg); } }
-@keyframes flipUp { from { opacity: 0; transform: perspective(800px) translateY(60px) rotateX(55deg); } }
-@keyframes zoomIn { from { opacity: 0; transform: perspective(1400px) translateZ(-300px); } }
-@keyframes rise { from { opacity: 0; transform: translateY(40px); } }
-@keyframes fade { from { opacity: 0; } }
-
 /* ---------- slide transitions (3D) ---------- */
 /* depth: new slide flies in from behind, old one pushes past the viewer */
 .depth-enter-active, .depth-leave-active { transition: transform .9s cubic-bezier(.2,.7,.2,1), opacity .9s ease, filter .9s ease; }
@@ -142,7 +114,6 @@
 
 /* ---------- floating picture: no frame, lifted off the blurred wall ---------- */
 .tframe { position: relative; display: inline-block; padding: 0; background: none; border: 0; box-shadow: none; }
-.tframe.card3d { border-radius: 14px; box-shadow: none; }
 .tframe img {
   display: block; object-fit: cover; border-radius: 14px;
   box-shadow:
@@ -160,3 +131,15 @@
 }
 .credit a { color: inherit; text-decoration: none; border-bottom: 1px dotted rgba(245,238,225,.4); }
 .credit a:hover { color: var(--gold); }
+
+/* ---------- picture placeholder (until the real image is added) ---------- */
+.ph {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  padding: 24px; text-align: center; border-radius: 14px;
+  background: linear-gradient(160deg, rgba(212,175,106,.10), rgba(30,24,20,.65));
+  border: 2px dashed rgba(212,175,106,.55);
+  box-shadow: 0 60px 110px rgba(0,0,0,.6), 0 24px 44px rgba(0,0,0,.4);
+}
+.ph-label { font-size: 26px; line-height: 1.4; color: var(--cream); }
+.ph-file { font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: rgba(212,175,106,.85); }
+.slidev-layout { background: radial-gradient(ellipse at 30% 40%, #2a2019 0%, var(--night) 70%); }

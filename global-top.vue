@@ -2,13 +2,13 @@
 import { computed, onBeforeUnmount, onMounted } from 'vue'
 import { useNav } from '@slidev/client'
 
-const { currentPage, total, next } = useNav()
+const { currentPage, total, next, prev } = useNav()
 // 0% on the cover, 100% on the last slide
 const pct = computed(() =>
   total.value > 1 ? ((currentPage.value - 1) / (total.value - 1)) * 100 : 100,
 )
 
-// Click on the slide → next slide (keyboard arrows still work as usual).
+// Click on the slide → next slide; wheel scrolls slides too (keyboard arrows still work as usual).
 // Global layers can mount more than once (e.g. overview thumbnails), so only one instance listens.
 const FLAG = '__takClickNav'
 let owner = false
@@ -26,15 +26,31 @@ function onClick(e: MouseEvent) {
   next()
 }
 
+// Mouse wheel / trackpad scroll → next or previous slide (one step per gesture).
+let wheelLock = 0
+function onWheel(e: WheelEvent) {
+  const t = e.target as HTMLElement | null
+  if (!t?.closest('#slideshow')) return
+  const d = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX
+  if (Math.abs(d) < 8) return
+  e.preventDefault()
+  const now = Date.now()
+  if (now < wheelLock) { wheelLock = Math.max(wheelLock, now + 250); return } // swallow the rest of one trackpad swipe
+  wheelLock = now + 700
+  d > 0 ? next() : prev()
+}
+
 onMounted(() => {
   const w = window as any
   if (w[FLAG]) return
   w[FLAG] = owner = true
   window.addEventListener('click', onClick)
+  window.addEventListener('wheel', onWheel, { passive: false })
 })
 onBeforeUnmount(() => {
   if (!owner) return
   window.removeEventListener('click', onClick)
+  window.removeEventListener('wheel', onWheel)
   ;(window as any)[FLAG] = false
 })
 </script>

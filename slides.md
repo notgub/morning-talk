@@ -11,419 +11,586 @@ defaults:
   layout: full
 ---
 
-<img class="bg-blur" src="/img/s1.jpeg" alt="">
+<Bg src="/img/p01.jpeg" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;right:110px;top:70px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-18deg;--rx:4deg;"><img style="width:394px;height:544px" src="/img/s1.jpeg" alt="ภาพวาดพระเจ้าตากทรงม้าในสมรภูมิ"></div>
+<div class="persp" style="position:absolute;right:100px;top:40px">
+  <div>
+    <div class="tframe"><Pic src="/img/p01.jpeg" :w="425" :h="640" label="พระเจ้าตากสินมหาราช" /></div>
   </div>
 </div>
 
 <div class="txt" style="left:96px;top:0;bottom:0;justify-content:center;width:640px">
-  <div class="mega" style="font-size:56px;color:var(--soft)" data-a="rise" data-d="550">ปาฏิหาริย์</div>
-  <div class="mega gold" style="font-size:132px;white-space:nowrap;margin-top:-8px" data-a="rise" data-d="750">พระเจ้าตาก</div>
+  <div class="mega" style="font-size:56px;color:var(--soft)">ปาฏิหาริย์</div>
+  <div class="mega gold" style="font-size:132px;white-space:nowrap;margin-top:-8px">พระเจ้าตาก</div>
 </div>
 
-<div class="credit">ภาพ: <a href="https://www.silpa-mag.com/history/article_160733" target="_blank">ศิลปวัฒนธรรม</a></div>
+<div class="credit">ภาพ: <a href="https://cbtthailand.dasta.or.th/webapp/relattraction/content/2649/" target="_blank">CBT Thailand (อพท.)</a></div>
 
 <!--
-(30 วินาที) เปิดด้วยชื่อเรื่อง “พระเจ้าตาก: ปาฏิหาริย์ที่สร้างและถูกสร้าง” วันนี้เราไม่ได้มาเล่าเรื่องการรบทัพจับศึก แต่จะเล่าเรื่องปาฏิหาริย์และเหตุการณ์เหนือธรรมชาติที่สอดแทรกอยู่ในพระราชประวัติของพระองค์
+เกริ่น: “เกิดขึ้นเอง… หรือถูกสร้างขึ้น?”
+
+(1 นาที) สวัสดีครับ ลองนึกดูนะครับ ตามบ้าน ตามร้านค้า ตามศาลต่าง ๆ เราจะเห็นรูปพระเจ้าตากตั้งบูชาอยู่เสมอ พระองค์เป็นกษัตริย์ที่คนไทยรักและเคารพมากที่สุดพระองค์หนึ่ง
+
+ชีวิตของพระองค์เต็มไปด้วยปาฏิหาริย์ ตั้งแต่ยังเป็นเด็กจนถึงหลังสวรรคต เรื่องเหล่านี้มีหน้าที่เดียวกัน คือบอกว่าพระองค์เป็น "ผู้มีบุญ"
+
+แต่เรื่องเล่าส่วนใหญ่ถูกบันทึกขึ้นหลังพระองค์สวรรคตไปนานแล้ว ระหว่างฟังวันนี้ อยากให้ลองถามตัวเองไปด้วยว่า ปาฏิหาริย์เหล่านี้ "เกิดขึ้นเอง" หรือ "ถูกสร้างขึ้น"
 -->
 
 ---
 
-<img class="bg-blur" src="/img/s8-1.jpeg" alt="">
+<Bg src="/img/p02.jpg" />
+<div class="vignette"></div>
 
-<div class="persp" style="position:absolute;left:100px;top:70px">
-  <div data-a="flyL" data-d="150">
-    <div class="tframe card3d" style="--ry:16deg;"><img style="width:404px;height:544px" src="/img/s8-1.jpeg" alt="พระบรมราชานุสาวรีย์พระเจ้าตากสิน"></div>
+<div class="persp" style="position:absolute;right:40px;top:136px">
+  <div>
+    <div class="tframe"><Pic src="/img/p02.jpg" :w="660" :h="448" label="เด็กชายสินถูกผูกกับเสาท่าน้ำ" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
+  <div class="mega">เด็กชายสิน</div>
+  <ul class="bullets">
+    <li>ลูกครึ่งจีน–ไทย ธรรมดาคนหนึ่ง</li>
+    <li>ดื้อจนถูกผูกกับเสาท่าน้ำ</li>
+    <li>น้ำขึ้น เสาหลุดลอย… แต่รอด</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: FB มูลนิธิเหม เวชกร</div>
+
+<!--
+เกริ่น: “จุดเริ่มต้น”
+
+(1 นาที) เรื่องเริ่มที่อยุธยาตอนปลาย มีเด็กชายลูกครึ่งจีน–ไทยคนหนึ่ง ชื่อ "สิน" ไม่ได้มีอะไรพิเศษ ได้รับการอุปการะเลี้ยงดูโดยเจ้าพระยาจักรี (ทองดี)
+
+เด็กชายสินดื้อและซนมาก วันหนึ่งพระอาจารย์ลงโทษด้วยการผูกติดกับเสาท่าน้ำ ตกกลางคืนน้ำขึ้น เสาหลุดลอยไปกับน้ำ ทุกคนคิดว่าเด็กคงไม่รอด
+
+แต่เด็กชายสินกลับปลอดภัย นี่คือปาฏิหาริย์แรกที่ถูกเล่าต่อกันมา ว่ามีสิ่งศักดิ์สิทธิ์คุ้มครองมาตั้งแต่เด็ก
+-->
+
+---
+
+<Bg src="/img/p03.jpeg" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;left:40px;top:171px">
+  <div>
+    <div class="tframe"><Pic src="/img/p03.jpeg" :w="700" :h="378" label="ซินแสจีนกับพระภิกษุสองรูป" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:780px;top:0;bottom:0;justify-content:center;width:450px">
+  <div class="mega">คำทำนาย</div>
+  <ul class="bullets">
+    <li>บวชเป็นพระสิน</li>
+    <li>พบเพื่อนพระ “ทองด้วง”</li>
+    <li>“รูปหนึ่งจะเป็นกษัตริย์<br>อีกรูปจะสืบต่อ”</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: FB Teerapong Sanguoyanyi</div>
+
+<!--
+เกริ่น: “สองเพื่อน สองชะตา”
+
+(1.5 นาที) อายุ 20 นายสินบวชเป็น "พระสิน" และได้พบเพื่อนพระอีกรูปหนึ่ง คือ "พระทองด้วง" ซึ่งต่อมาคือรัชกาลที่ 1
+
+วันหนึ่ง ซินแสชาวจีนเห็นพระทั้งสองรูป แล้วทำนายว่า รูปหนึ่งจะได้เป็นกษัตริย์กอบกู้บ้านเมือง อีกรูปหนึ่งจะได้สืบราชสมบัติต่อ
+
+(ทิ้งจังหวะ) จำคำทำนายนี้ไว้นะครับ เพราะมันจะกลับมาอีกครั้งตอนท้ายเรื่อง
+-->
+
+---
+
+<Bg src="/img/p04.jpg" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;right:40px;top:60px">
+  <div>
+    <div class="tframe"><Pic src="/img/p04.jpg" :w="640" :h="431" label="กรุงศรีอยุธยาถูกเผา" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;right:400px;top:440px">
+  <div>
+    <div class="tframe"><Pic src="/img/p04-b.jpg" :w="320" :h="206" label="พระยาตากตีฝ่าวงล้อม" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
+  <div class="mega">กรุงแตก</div>
+  <ul class="bullets">
+    <li>นายสินกลายเป็น “พระยาตาก”</li>
+    <li>รู้ว่าต้านพม่าไม่ไหว</li>
+    <li>ตีฝ่าวงล้อม มุ่งตะวันออก</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/74308593" target="_blank">Tris T7 / Wikimedia Commons</a> (CC BY 4.0) · FB Teerapong Sanguoyanyi</div>
+
+<!--
+เกริ่น: “ช่วงเวลาที่มืดที่สุด”
+
+(1 นาที) นายสินเข้ารับราชการและก้าวหน้าเรื่อยมา จนได้เป็น "พระยาตาก" เจ้าเมืองตาก ส่วนเพื่อนเก่า นายทองด้วง เป็นยกกระบัตรเมืองราชบุรี
+
+แล้วสงครามกับพม่าก็มาถึง พระยาตากนำทัพมาช่วยรักษากรุงศรีอยุธยา แต่เมื่อเห็นว่าไม่อาจต้านไว้ได้ จึงรวบรวมไพร่พลตีฝ่าวงล้อมออกไปทางหัวเมืองชายทะเลตะวันออก เพื่อไปรวบรวมกำลังแล้วกลับมากอบกู้
+-->
+
+---
+
+<Bg src="/img/p05.jpg" />
+<div class="vignette"></div>
+
+<div class="txt" style="left:80px;right:80px;top:0;bottom:0;justify-content:center;align-items:center;text-align:center">
+  <div class="mega gold" style="font-size:96px">ขุนนาง… หรือ “เจ้า”?</div>
+  <ul class="bullets" style="align-self:center;text-align:left">
+    <li>เป็นแค่ขุนนาง คนไม่ยำเกรง</li>
+    <li>รวบรวมกำลังได้ยาก</li>
+    <li>จึงตัดสินใจ “ตั้งตนเป็นเจ้า”</li>
+  </ul>
+</div>
+
+<!--
+เกริ่น: “ที่ระยอง”
+
+(1 นาที) [ภาพพื้นหลัง: public/img/p05.jpg เช่น ค่ายทหาร หรือเมืองระยอง]
+
+ที่เมืองระยอง พระยาตากเรียกไพร่พลมาปรึกษา ถ้ายังเป็นแค่ขุนนางคนหนึ่ง ใครจะยอมมาเข้าด้วย ใครจะยำเกรง
+
+พระองค์จึงตัดสินใจครั้งใหญ่ "ตั้งตนขึ้นเป็นเจ้า" เพื่อให้รวบรวมผู้คนได้ง่ายขึ้น
+
+แต่การตั้งตนเป็นเจ้า ต้องมีอะไรมารองรับ...
+-->
+
+---
+
+<Bg src="/img/p06.jpg" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;left:40px;top:174px">
+  <div>
+    <div class="tframe"><Pic src="/img/p06.jpg" :w="680" :h="372" label="ต้นตาลบิดเป็นเกลียว (ตาลขด)" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:760px;top:0;bottom:0;justify-content:center;width:470px">
+  <div class="mega">ตาลขด</div>
+  <ul class="bullets">
+    <li>ทันทีที่ประกาศตนเป็น “เจ้าตาก”</li>
+    <li>พายุบิดต้นตาลเป็นเกลียว</li>
+    <li>“เทพยดารับรู้ และเห็นชอบ”</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: FB เกร็ดประวัติศาสตร์ v 2</div>
+
+<!--
+เกริ่น: “วันที่ฟ้ารับรู้”
+
+(1 นาที) และทันทีที่ประกาศตนเป็น "เจ้าตาก" ก็เกิดลมพายุพัดต้นตาลจนบิดเป็นเกลียว และไม่คลายกลับคืนดังเดิม
+
+ผู้คนตีความว่า เทพยดาอารักษ์ทั้งหลายรับรู้และเห็นชอบด้วย
+
+นี่คือ "ใบรับรอง" จากฟ้า ในวันที่พระองค์ต้องการมันที่สุด
+-->
+
+---
+
+<Bg src="/img/p07.jpeg" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;right:50px;top:50px">
+  <div>
+    <div class="tframe"><Pic src="/img/p07.jpeg" :w="450" :h="600" label="พระสุบิน: บูรพกษัตริย์อยุธยา" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;right:400px;top:460px">
+  <div>
+    <div class="tframe"><Pic src="/img/p07-b.jpg" :w="300" :h="196" label="แผนที่กรุงธนบุรี" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
+  <div class="mega">พระสุบิน</div>
+  <ul class="bullets">
+    <li>ฝัน: “ไปสร้างเมืองที่ใหม่”</li>
+    <li>อยุธยาบอบช้ำ ข้าศึกรู้ทาง</li>
+    <li>ธนบุรีติดทะเล ถอยทางเรือได้</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: FB เกร็ดประวัติศาสตร์ v 2 · FB Bangkok Pulse By Pisut Jarintippitack</div>
+
+<!--
+เกริ่น: “เสียงจากบรรพกษัตริย์”
+
+(1.5 นาที) เจ้าตากรวบรวมกำลังกลับมากู้บ้านเมืองได้สำเร็จ และตั้งใจจะบูรณะกรุงศรีอยุธยาให้กลับมาเหมือนเดิม
+
+แต่คืนหนึ่ง พระองค์ทรงพระสุบินเห็นบูรพกษัตริย์อยุธยาทุกพระองค์มาบอกว่า จงไปสร้างบ้านเมืองในที่แห่งใหม่
+
+ฟังดูเป็นปาฏิหาริย์ แต่ถ้าดูเหตุผลจริง ๆ ก็ชัดเจนมาก
+1) อยุธยาบอบช้ำหนัก บูรณะต้องใช้เงินมหาศาล และข้าศึกรู้เส้นทางดีแล้ว ป้องกันยาก
+2) ธนบุรีเป็นหัวเมืองชายทะเล ถ้าข้าศึกมาตี ก็ถอยทัพทางเรือได้
+
+พระองค์จึงสถาปนากรุงธนบุรี และขึ้นครองราชย์เป็นสมเด็จพระเจ้ากรุงธนบุรี
+
+สังเกตนะครับ ความฝันมาพร้อมเหตุผลทางยุทธศาสตร์พอดี
+-->
+
+---
+
+<Bg src="/img/p08.jpg" />
+<div class="vignette"></div>
+
+<div class="txt" style="left:80px;right:80px;top:0;bottom:0;justify-content:center;align-items:center;text-align:center">
+  <div class="mega">กษัตริย์สามัญชน</div>
+  <ul class="bullets" style="align-self:center;text-align:left">
+    <li>ไม่มี “เลือดสีน้ำเงิน” อย่างกษัตริย์อยุธยา</li>
+    <li>อ้างความเป็นสมมติเทพไม่ได้</li>
+    <li>จึงต้องสร้าง “ความศักดิ์สิทธิ์” ด้วยปาฏิหาริย์</li>
+    <li>และรอ… จังหวะที่ใช่</li>
+  </ul>
+</div>
+
+<!--
+เกริ่น: “แต่… มีปัญหาใหญ่ข้อหนึ่ง”
+
+(1.5 นาที) [ภาพพื้นหลัง: public/img/p08.jpg เช่น ภาพวาดกษัตริย์อยุธยา หรือประชาชนถวายความเคารพกษัตริย์]
+
+ถึงตรงนี้ พระองค์เป็นกษัตริย์แล้ว แต่มีปัญหาใหญ่ข้อหนึ่ง
+
+กษัตริย์อยุธยาก่อนหน้านี้สืบเชื้อสายกันมา มี "เลือดสีน้ำเงิน" แต่พระองค์เป็นสามัญชน เป็นลูกครึ่งจีน จะอ้างบุญบารมีหรือความเป็นอวตารของเทพเจ้าแบบกษัตริย์เดิมก็ไม่ได้
+
+สมัยนั้น การปกครองไม่ได้ใช้แค่ฝีมือ คนต้องเชื่อว่ากษัตริย์ "ศักดิ์สิทธิ์" มีสถานะดุจเทพยดา
+
+ทางออกจึงเป็นปาฏิหาริย์ และปาฏิหาริย์ต้องเกิดในจังหวะที่เหมาะสม ซึ่งจังหวะแรกก็มาถึง... กลางทะเล
+-->
+
+---
+
+<Bg src="/img/p09.jpg" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;right:40px;top:50px">
+  <div>
+    <div class="tframe"><Pic src="/img/p09.jpg" :w="660" :h="455" label="เรือรบโบราณกลางพายุ" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;right:520px;top:380px">
+  <div>
+    <div class="tframe"><Pic src="/img/p09-b.jpg" :w="210" :h="280" label="แผนที่ก๊กต่าง ๆ" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:460px">
+  <div class="mega">คลื่นสงบ</div>
+  <ul class="bullets">
+    <li>นครศรีธรรมราชแข็งเมือง</li>
+    <li>ยกทัพเรือ… เจอพายุ เรือแตก</li>
+    <li>อธิษฐานจบ คลื่นสงบทันที</li>
+    <li>ทหารเชื่อ: “สั่งฟ้าได้”</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: <a href="https://pixabay.com/th/illustrations/" target="_blank">Pixabay</a> · FB เกร็ดประวัติศาสตร์ v 2</div>
+
+<!--
+เกริ่น: “ปาฏิหาริย์กลางทะเล”
+
+(1.5 นาที) หลังตั้งกรุงธนบุรี บ้านเมืองยังแตกเป็น "ก๊ก" ต่าง ๆ ตั้งตัวเป็นอิสระ ที่สำคัญคือนครศรีธรรมราชซึ่งแข็งเมือง
+
+พระเจ้าตากยกทัพเรือลงไปปราบ แต่กลางทาง เกิดพายุรุนแรง เรือบังคับแตก กองทัพเดินต่อไม่ได้
+
+พระองค์ทรงตั้งจิตอธิษฐานต่อเทพผู้พิทักษ์มหาสมุทร ขอให้คลื่นลมสงบด้วยบุญบารมีที่สะสมมา และพอสิ้นคำอธิษฐาน คลื่นลมก็สงบลงทันที
+
+ลองนึกภาพทหารทั้งกองทัพที่เห็นเหตุการณ์นี้ พวกเขาเชื่อทันทีว่ากษัตริย์ของตน "สั่งฟ้าสั่งฝน" ได้ และการทัพครั้งนั้นก็ปราบนครศรีธรรมราชได้สำเร็จ
+-->
+
+---
+
+<Bg src="/img/p10.jpg" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;left:80px;top:60px">
+  <div>
+    <div class="tframe"><Pic src="/img/p10.jpg" :w="587" :h="600" label="ทัพในป่าเขา / ฝนตกหนัก" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:740px;top:0;bottom:0;justify-content:center;width:480px">
+  <div class="mega">เรียกฝน</div>
+  <ul class="bullets">
+    <li>ยกทัพตีเชียงใหม่</li>
+    <li>กลางป่า ทัพขาดน้ำ</li>
+    <li>ตั้งศาล อธิษฐานขอฝน</li>
+    <li>ฟ้าโปร่ง… ฝนตกหนัก</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: FB ภาพเก่าในอดีต</div>
+
+<!--
+เกริ่น: “ปาฏิหาริย์กลางป่า”
+
+(1.5 นาที) ปาฏิหาริย์ครั้งต่อมาอยู่ทางเหนือ พระเจ้าตากต้องการยึดเชียงใหม่ เมืองยุทธศาสตร์สำคัญที่พม่ายึดครองอยู่
+
+ระหว่างเดินทัพผ่านป่าเขา กองทัพกันดารน้ำ พระองค์สั่งให้ตั้งศาลบวงสรวงเทพยดาผู้พิทักษ์ขุนเขา แล้วอธิษฐานขอฝน
+
+จากท้องฟ้าที่โปร่ง เมฆก็รวมตัว ฝนตกหนักจนทหารเก็บน้ำได้เต็มที่ เรื่องนี้เล่าต่อกันไปทั่วกองทัพ ศรัทธาในตัวพระองค์ขึ้นถึงจุดสูงสุด
+
+เชียงใหม่ถูกยึดได้ในที่สุด
+
+(ทิ้งจังหวะ) แต่ปาฏิหาริย์... มีราคาที่ต้องจ่าย
+-->
+
+---
+
+<Bg src="/img/p11.webp" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;right:40px;top:147px">
+  <div>
+    <div class="tframe"><Pic src="/img/p11.webp" :w="640" :h="427" label="พระเจ้าตากทรงกรรมฐาน" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:500px">
+  <div class="mega gold" style="font-size:130px">“จะเหาะ”</div>
+  <ul class="bullets">
+    <li>ต้องพิสูจน์ “บุญ” ไม่หยุด</li>
+    <li>บำเพ็ญกรรมฐาน เชื่อว่าเหาะได้</li>
+    <li>ขุนนางเก่า: “ผิดขนบ” “วิปลาส”</li>
+  </ul>
+</div>
+
+<div class="credit">ภาพ: <a href="https://www.thewildchronicles.com/blog/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B2%E0%B8%81%E0%B8%95%E0%B8%A3%E0%B8%B1%E0%B8%AA%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AB%E0%B8%B2" target="_blank">The Wild Chronicles</a></div>
+
+<!--
+เกริ่น: “ราคาของปาฏิหาริย์”
+
+(1.5 นาที) ราคานั้นคือ เมื่อความชอบธรรมมาจากปาฏิหาริย์ พระองค์ต้อง "พิสูจน์ตัวเอง" ต่อไปเรื่อย ๆ เพื่อรักษาภาพผู้มีบุญ
+
+ปลายรัชกาล พระองค์ทรงสอนพระภิกษุเรื่องวิปัสสนา และบันทึกของบาทหลวงต่างชาติเล่าว่า พระองค์ทรงเชื่อว่าจะ "เหาะ" ได้ จากการบำเพ็ญกรรมฐานอย่างหนัก
+
+ขุนนางผู้ใหญ่ โดยเฉพาะกลุ่มที่รับราชการมาตั้งแต่สมัยอยุธยา มองว่าผิดประเพณี ไม่ถูกขนบ
+
+สิ่งที่เคยทำให้คนศรัทธา กลับถูกหยิบมาใช้ตั้งข้อสงสัยในพระสติ
+-->
+
+---
+
+<Bg src="/img/p12.jpg" />
+<div class="vignette"></div>
+
+<div class="persp" style="position:absolute;left:80px;top:50px">
+  <div>
+    <div class="tframe"><Pic src="/img/p12.jpg" :w="477" :h="620" label="เจ้าพระยาจักรี (ทองด้วง)" /></div>
   </div>
 </div>
 
 <div class="txt" style="left:640px;top:0;bottom:0;justify-content:center;width:560px">
-  <div class="mega">ศรัทธา</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>มีรูปบูชาตามบ้านเรือน</li>
-    <li>ปาฏิหาริย์ตั้งแต่เกิดจนหลังสวรรคต</li>
-    <li>จริงไหม ไม่สำคัญเท่า “เรามองท่านอย่างไร”</li>
+  <div class="mega">เพื่อนเก่า</div>
+  <ul class="bullets">
+    <li>กบฏพระยาสรรค์</li>
+    <li>เจ้าพระยาจักรี (ทองด้วง) กลับมา</li>
+    <li>ขอพบ… แต่ถูกปฏิเสธ</li>
   </ul>
 </div>
 
-<div class="credit">ภาพ: <a href="https://cbtthailand.dasta.or.th/webapp/relattraction/content/2649/" target="_blank">CBT Thailand (อพท.)</a></div>
+<div class="credit">ภาพ: FB มูลนิธิอนุรักษ์โบราณสถานในพระราชวังเดิม</div>
 
 <!--
-(1-2 นาที) พระเจ้าตากเป็นหนึ่งในบุคคลประวัติศาสตร์ที่คนไทยเคารพ นับถือ บูชามากที่สุด ไปดูตามบ้านเรือนจะเห็นรูปพระเจ้าตากตั้งไว้ในฐานะสิ่งศักดิ์สิทธิ์
+เกริ่น: “คำทำนายกลับมา”
 
-เรื่องเล่าปาฏิหาริย์ของพระองค์มีตั้งแต่ตอนเกิด ไปจนถึงหลังสวรรคต เพื่อสะท้อน “ความเป็นผู้มีบุญ” ในฐานะมหาราชผู้กอบกู้เอกราช
+(1.5 นาที) แล้วก็เกิดกบฏพระยาสรรค์ขึ้นในกรุงธนบุรี
 
-บางเรื่องอาจบันทึกหรือแต่งเติมขึ้นภายหลัง แต่ประเด็นไม่ใช่ว่าจริงหรือไม่จริง ประเด็นคือ “เรามองพระเจ้าตากอย่างไร” จึงเกิดเรื่องแบบนี้ขึ้นมา
+เจ้าพระยาจักรี (ทองด้วง) และเจ้าพระยาสุรสีห์ (บุญมา) ยกทัพกลับจากกัมพูชามาปราบ ขุนนางตีความว่าพระเจ้าตาก "วิปลาส" ไม่อยู่ในทศพิธราชธรรม
+
+พระองค์ขอพูดคุยกับเจ้าพระยาจักรี... แต่ถูกปฏิเสธ
+
+(ทิ้งจังหวะ) จำคำทำนายของซินแสได้ไหมครับ "รูปหนึ่งจะเป็นกษัตริย์กอบกู้บ้านเมือง อีกรูปจะสืบราชสมบัติต่อ" เพื่อนพระสองรูปในวันนั้น วันนี้อยู่กันคนละฝั่ง และคำทำนายก็เป็นจริงทั้งสองข้อ
 -->
 
 ---
 
-<img class="bg-blur" src="/img/s3-2.jpeg" alt="">
+<Bg src="/img/p13.webp" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;right:80px;top:150px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-14deg;--rx:3deg"><img style="width:560px;height:380px" src="/img/s3-2.jpeg" alt="จิตรกรรมซินแสชาวจีนพบพระภิกษุสองรูป"></div>
+<div class="persp" style="position:absolute;left:0;right:0;top:40px;display:flex;justify-content:center">
+  <div>
+    <div class="tframe"><Pic src="/img/p13.webp" :w="649" :h="470" label="ป้อมวิชัยประสิทธิ์" /></div>
   </div>
 </div>
 
-<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:520px">
-  <div class="mega">ผู้มีบุญ</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>รอดจากเสาท่าน้ำ วัดโกษาวาส</li>
-    <li>ซินแสทำนาย: สิน → กษัตริย์</li>
-    <li>ทองด้วง → ผู้สืบราชสมบัติ</li>
-  </ul>
+<div class="txt" style="left:80px;right:80px;bottom:70px;align-items:center;text-align:center">
+  <div class="mega" style="font-size:72px">ป้อมวิชัยประสิทธิ์</div>
 </div>
 
-
-<div class="credit">ภาพ: กลุ่มลักษณะไทย</div>
+<div class="credit">ภาพ: <a href="https://www.thairath.co.th/lifestyle/travel/thaitravel/1235531" target="_blank">ไทยรัฐ</a></div>
 
 <!--
-(2-3 นาที) ชาติกำเนิด: นามเดิม “สิน” เป็นลูกครึ่ง แม่เป็นคนไทยเชื้อสายจีน พ่อเป็นจีนแท้ ตามกระแสความเชื่อหนึ่ง ได้รับการเลี้ยงดูจากเจ้าพระยาจักรี ขุนนางผู้ใหญ่สมัยอยุธยาตอนปลาย และฝากให้พระอาจารย์ทองดี วัดโกษาวาส อบรมสั่งสอน
+(30 วินาที) พระเจ้าตากถูกสำเร็จโทษที่ป้อมวิชัยประสิทธิ์
 
-เด็กชายสินซน พระอาจารย์ลงโทษด้วยการผูกไว้กับเสาท่าน้ำหน้าวัด ตอนนั้นน้ำแค่เอว แล้วท่านก็ขึ้นไปจำวัดจนลืม นึกได้อีกทีตอนเย็นน้ำขึ้นแล้ว รีบวิ่งไปดู ปรากฏว่าเสาหลุดลอยออกไป เด็กชายสินไม่เป็นอันตราย ความหมาย: ผู้มีบุญต้องแคล้วคลาดมาตั้งแต่เด็ก
-
-เมื่ออายุครบ 20 บวชเป็นพระภิกษุ วันหนึ่งยืนรอบิณฑบาตกับพระภิกษุทองด้วง ซินแสจีนเดินผ่านมา พิจารณาแล้วทำนายว่า พระภิกษุสินจะได้กอบกู้บ้านเมืองและเป็นกษัตริย์ ส่วนพระภิกษุทองด้วงจะได้สืบราชสมบัติต่อ ฟังดูห่างไกลความจริงมากในวันนั้น แต่สถานการณ์บ้านเมืองสร้างวีรบุรุษ
+(เงียบสักครู่ ปล่อยให้ภาพทำงาน แล้วค่อยกดไปหน้าถัดไป)
 -->
 
 ---
 
-<img class="bg-blur" src="/img/s2-1.jpeg" alt="">
+<Bg src="/img/p14.jpg" />
 <div class="vignette"></div>
 
-<div class="txt" style="left:80px;top:96px;width:470px">
-  <div class="mega" style="font-size:72px;white-space:nowrap">แหกวงล้อม</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>พม่าล้อมกรุงศรีอยุธยา</li>
-    <li>ฝ่าวงล้อมไปหัวเมืองตะวันออก</li>
-    <li>รวบรวมคนกลับมากู้กรุง</li>
+<div class="persp" style="position:absolute;right:40px;top:135px">
+  <div>
+    <div class="tframe"><Pic src="/img/p14.jpg" :w="600" :h="450" label="หุ่นดินพระเจ้าตาก วัดหงส์รัตนาราม" /></div>
+  </div>
+</div>
+
+<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:540px">
+  <div class="mega" style="font-size:96px;white-space:nowrap">ดินเปื้อนเลือด</div>
+  <ul class="bullets">
+    <li>ขุนนางเห็นท่าน “ไร้พระเศียร”</li>
+    <li>พานหลุดมือ เลือดเปื้อนดิน</li>
+    <li>ปั้นเป็นพระรูป สร้างศาลวัดหงส์</li>
   </ul>
 </div>
 
-<div class="persp" style="position:absolute;left:0;top:0;width:1280px;height:720px">
-  <div style="position:absolute;left:520px;top:300px" data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-22deg;--rz:-3deg;"><img style="width:304px;height:194px" src="/img/s2-2.jpeg" alt="กรุงศรีอยุธยาถูกเผา"></div>
-  </div>
-  <div style="position:absolute;left:760px;top:150px" data-a="flyR" data-d="450">
-    <div class="tframe card3d" style="--ry:-18deg;"><img style="width:364px;height:234px" src="/img/s2-3.jpeg" alt="พระยาตากนำทัพตีฝ่าวงล้อม"></div>
-  </div>
-  <div style="position:absolute;left:840px;top:420px" data-a="flyR" data-d="700">
-    <div class="tframe card3d" style="--ry:-14deg;--rz:2deg;"><img style="width:294px;height:154px" src="/img/s4-4.jpeg" alt="ช้างทรงพังประตูเมืองจันทบุรี"></div>
-  </div>
-</div>
-
-<div class="credit">ภาพ: เพจเกร็ดประวัติศาสตร์ v 2 · กลุ่ม AI Artists Thailand ศิลปะเอไอ</div>
+<div class="credit">ภาพ: FB เกร็ดประวัติศาสตร์ v 2</div>
 
 <!--
-(1 นาที) สงครามเสียกรุงศรีอยุธยาครั้งที่ 2 พระยาตาก เจ้าเมืองตาก ยกทัพมาช่วยรบ แต่เห็นว่าครั้งนี้ยังไงก็สู้ไม่ได้ จึงรวบรวมไพร่พลแหกวงล้อมข้าศึก ไปทางหัวเมืองชายทะเลตะวันออก เพื่อรวบรวมคนกลับมากู้กรุงศรีฯ จากนั้นไปตีจันทบุรีและหัวเมืองต่าง ๆ จนกอบกู้กรุงศรีอยุธยาคืนได้สำเร็จ
+เกริ่น: “แต่เรื่องยังไม่จบ”
+
+(1.5 นาที) แต่เรื่องยังไม่จบ
+
+ระหว่างเคลื่อนพระศพไปวัดอินทาราม ขุนนางผู้ถือพานรองพระโลหิต เดินผ่านวัดหงส์รัตนาราม แล้วเห็นพระเจ้าตากยืนอยู่... โดยไม่มีพระเศียร
+
+เขาตกใจจนพานหลุดมือ พระโลหิตหกเปื้อนดิน
+
+ขุนนางคนนั้นเก็บดินเปื้อนเลือดมาปั้นเป็นพระรูปพระเจ้าตาก แล้วสร้างศาลไว้ที่วัดหงส์ ซึ่งยังอยู่มาจนทุกวันนี้
 -->
 
 ---
 
-<img class="bg-blur" src="/img/s4-2.jpeg" alt="">
+<Bg src="/img/p15.jpg" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;right:150px;top:82px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-12deg;--rx:3deg"><img style="width:400px;height:520px" src="/img/s4-2.jpeg" alt="ต้นตาลขดเป็นเกลียวที่ระยอง"></div>
+<div class="persp" style="position:absolute;left:40px;top:177px">
+  <div>
+    <div class="tframe"><Pic src="/img/p15.jpg" :w="700" :h="367" label="ทหาร ตำรวจไหว้ศาลพระเจ้าตาก วัดหงส์" /></div>
   </div>
 </div>
 
-<div class="txt" style="left:96px;top:0;bottom:0;justify-content:center;width:560px">
-  <div class="mega">ตาลขด</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>ตั้งตนเป็น “เจ้าตาก” ที่ระยอง</li>
-    <li>พายุพัดต้นตาลขดเป็นเกลียว</li>
-    <li>เทพยดาเห็นชอบ</li>
+<div class="txt" style="left:780px;top:0;bottom:0;justify-content:center;width:450px">
+  <div class="mega" style="font-size:92px;white-space:nowrap">ศาลวัดหงส์</div>
+  <ul class="bullets">
+    <li>ทหาร ตำรวจ มาขอพร</li>
+    <li>บนแล้วไม่แก้… ป่วยหนัก</li>
+    <li>ภรรยาฝันเห็นท่านมาทวง</li>
   </ul>
 </div>
 
-
-<div class="credit">ภาพ: เพจเกร็ดประวัติศาสตร์ v 2</div>
+<div class="credit">ภาพ: <a href="https://www.silpa-mag.com/culture/article_56568" target="_blank">ศิลปวัฒนธรรม</a></div>
 
 <!--
-(1.5 นาที) ทัพไปถึงระยองถูกต่อต้าน เสียกำลังพลมาก พระยาตากปรึกษาไพร่พลว่า เราเป็นแค่พระยา ใครจะฟัง ต้องยกตัวเองขึ้นเป็นเจ้าให้คนยำเกรง จึงตั้งตนเป็น “เจ้าตาก”
+เกริ่น: “ปาฏิหาริย์ไม่เคยจบ”
 
-ในที่ประชุมทัพนั้นเกิดเหตุอัศจรรย์ ลมพายุพัดต้นตาลต้นหนึ่งจนขดเป็นเกลียว เมื่อลมสงบต้นตาลก็ไม่คลายกลับ เรียกว่า “ตาลขด”
+(1 นาที) หลังสวรรคต รัชกาลที่ 1 จัดงานพระบรมศพอย่างยิ่งใหญ่ และศาลที่วัดหงส์ก็กลายเป็นศูนย์รวมศรัทธา โดยเฉพาะทหารและตำรวจที่เชื่อว่ามาไหว้แล้วจะก้าวหน้า
 
-ความหมาย: เทพยดาอารักษ์รับรู้และเห็นดีเห็นงามกับการตั้งตนเป็นเจ้า จึงฝากเครื่องหมายไว้
+มีเรื่องเล่าว่า นายทหารคนหนึ่งบนไว้แล้วไม่แก้บน จนป่วยหนัก ภรรยาฝันเห็นพระเจ้าตากมาทวงสัญญา พอแก้บน นายทหารก็หายป่วยอย่างน่าอัศจรรย์
 -->
 
 ---
 
-<img class="bg-blur" src="/img/s5-1.jpeg" alt="">
+<Bg src="/img/p16.jpg" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;right:130px;top:70px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-14deg;--rx:3deg"><img style="width:460px;height:420px" src="/img/s5-1.jpeg" alt="พระสุบินนิมิต บูรพกษัตริย์ปรากฏเหนือกรุงศรีอยุธยา"></div>
+<div class="persp" style="position:absolute;right:40px;top:80px">
+  <div>
+    <div class="tframe"><Pic src="/img/p16.jpg" :w="680" :h="357" label="อนุสาวรีย์พระเจ้าตากสิน วงเวียนใหญ่" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;right:440px;top:450px">
+  <div>
+    <div class="tframe"><Pic src="/img/p16-b.jpg" :w="300" :h="196" label="จอมพล ป. / เรือหลวงศรีอยุธยา" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;right:60px;top:450px">
+  <div>
+    <div class="tframe"><Pic src="/img/p16-c.jpeg" :w="280" :h="210" label="พิธีถวายราชสักการะ วันสมเด็จพระเจ้าตากสินมหาราช" /></div>
   </div>
 </div>
 
-<div class="persp" style="position:absolute;right:50px;bottom:40px">
-  <div data-a="flyR" data-d="900">
-    <div class="tframe card3d" style="--ry:-18deg;--rx:3deg"><img style="width:240px;height:170px" src="/img/s5-3.jpeg" alt="แผนที่อาณาจักรกรุงธนบุรี"></div>
-  </div>
-</div>
-
-<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:520px">
-  <div class="mega" style="font-size:96px">พระสุบิน</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>บูรพกษัตริย์ให้สร้างเมืองใหม่</li>
-    <li>บูรณะแพงกว่าสร้างใหม่</li>
-    <li>ธนบุรีติดทะเล ถอยได้</li>
-  </ul>
-</div>
-
-
-<div class="credit">ภาพ: เพจเกร็ดประวัติศาสตร์ v 2</div>
-
-<!--
-(2 นาที) หลังกู้กรุงศรีฯ คืนได้ เจ้าตากตั้งใจจะบูรณะให้ดีดังเดิม คืนนั้นบรรทมที่พระที่นั่งทรงปืน ทรงพระสุบินเห็นบูรพกษัตริย์อยุธยาทุกพระองค์มายืนเรียงกัน รับสั่งว่าอย่ารื้อฟื้นอาณาจักรนี้ จงไปสร้างบ้านเมืองที่ใหม่ เจ้าตากเชื่อและเปลี่ยนแผน
-
-แต่ถ้าเชื่อแค่ความฝัน คงไม่ทำการใหญ่ได้ถึงขั้นนี้ มีเหตุผลทางยุทธศาสตร์รองรับ
-1) อยุธยาบอบช้ำหนักมาก การบูรณะใช้งบมหาศาล จนสร้างใหม่ยังถูกกว่า
-2) เมืองที่ข้าศึกตีแตกแล้ว ข้าศึกย่อมรู้ขุมกำลังและทางหนีทีไล่ ถ้ามาตีอีกจะง่าย
-3) ธนบุรีอยู่ใกล้ทะเล ถ้ารับศึกไม่ไหวก็ลงเรือไปหัวเมืองตะวันออกได้ จึงสถาปนาธนบุรีเป็นราชธานีใหม่
-
-ความหมาย: ปาฏิหาริย์ที่สนับสนุนการตัดสินใจซึ่งมีเหตุผลเชิงกลยุทธ์รองรับ
--->
-
----
-
-<img class="bg-blur" src="/img/s1.jpeg" alt="">
-<div class="vignette"></div>
-
-<div class="txt" style="left:80px;right:80px;top:0;bottom:0;justify-content:center;align-items:center;text-align:center">
-  <div class="mega" data-a="zoomIn" data-d="200">กษัตริย์สามัญชน</div>
-  <ul class="bullets" data-a="rise" data-d="450" style="align-self:center;text-align:left">
-    <li>ไม่มีสายเลือดกษัตริย์</li>
-    <li>ต้องสร้าง “บารมี” ด้วยปาฏิหาริย์</li>
-  </ul>
-</div>
-
-
-<div class="credit">ภาพ: <a href="https://www.silpa-mag.com/history/article_160733" target="_blank">ศิลปวัฒนธรรม</a></div>
-
-<!--
-(1 นาที) ขึ้นครองราชย์ที่ธนบุรี พระเจ้าตากตระหนักดีว่าตนมีชาติกำเนิดสามัญชน เป็นลูกครึ่งจีน อ้างบุญญาบารมีแบบกษัตริย์อยุธยาที่สืบสายเลือดมาหลายร้อยปีไม่ได้ (กษัตริย์อยุธยาอ้างเป็นพระวิษณุอวตาร พระศิวะอวตาร)
-
-การเป็นกษัตริย์ในแผ่นดินไทยไม่ใช่เรื่องฝีมืออย่างเดียว เราเรียกกษัตริย์ว่า “พระเจ้าอยู่หัว” สถานะสูงส่งดุจเทพยดา ถ้าไม่มีความศักดิ์สิทธิ์ การปกครองจะสั่นคลอน พระองค์จึงต้องหาจังหวะสร้างปาฏิหาริย์
-
-ศักดิ์ของพระนารายณ์หรือพระนเรศวรไม่ต้องผลิตซ้ำ แต่พระเจ้าตากต้องพิสูจน์ตัวเองอยู่ตลอด
--->
-
----
-
-<img class="bg-blur" src="/img/s6-1.webp" alt="">
-<div class="vignette"></div>
-
-<div class="persp" style="position:absolute;right:80px;top:150px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-14deg;--rx:3deg"><img style="width:600px;height:340px" src="/img/s6-1.webp" alt="เรือกลางพายุคลื่นลมรุนแรง"></div>
-  </div>
-</div>
-
-<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
-  <div class="mega">คลื่นสงบ</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>ทัพเรือไปปราบนครศรีธรรมราช</li>
-    <li>พายุใหญ่ เรือแตก</li>
-    <li>อธิษฐาน คลื่นสงบทันที</li>
-  </ul>
-</div>
-
-
-<div class="credit">ภาพ: <a href="https://www.reddit.com/r/wallpaper/comments/hvcj8l/pirate_ship_in_a_storm_1920x1080/" target="_blank">reddit r/wallpaper</a></div>
-
-<!--
-(1.5 นาที) นครศรีธรรมราชแข็งเมืองตั้งแต่กรุงศรีฯ แตก มองว่า ลูกนายไหฮองจะมาตั้งตัวเป็นเจ้าได้ยังไง ส่งขุนทหารไปก็ไม่สำเร็จ พระเจ้าตากจึงยกทัพเรือไปเอง ออกปากอ่าวสมุทรสงคราม เกิดพายุแรงจนเรือแตกและล่ม
-
-พระองค์ตรัสว่าอย่าวิตก ให้ตั้งเครื่องบวงสรวงเทพยดาผู้พิทักษ์มหาสมุทร แล้วตั้งจิตอธิษฐานด้วยบุญบารมีที่สั่งสมมา ขอให้คลื่นสงบ
-
-อธิษฐานขาดคำ คลื่นสงบลง ทางทหารคือเดินทัพต่อได้ แต่อีกด้านคือทุกสายตามองมาที่กษัตริย์ของเรา ผู้สั่งฟ้าสั่งฝนได้ และปราบนครศรีธรรมราชได้สำเร็จ
--->
-
----
-
-<img class="bg-blur" src="/img/s6-2.jpeg" alt="">
-<div class="vignette"></div>
-
-<div class="persp" style="position:absolute;right:70px;top:110px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-16deg;"><img style="width:624px;height:354px" src="/img/s6-2.jpeg" alt="จิตรกรรมไทยพิธีขอฝน"></div>
-  </div>
-</div>
-
-<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:470px">
-  <div class="mega" style="font-size:96px">เรียกฝน</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>ทัพไปเชียงใหม่ กันดารน้ำ</li>
-    <li>บวงสรวงขอฝน</li>
-    <li>ฟ้าโปร่ง → ฝนตกหนัก</li>
-  </ul>
-</div>
-
-<div class="credit">ภาพ: <a href="http://kruitti.com/22567/website_takchinawat/p1.html" target="_blank">kruitti.com</a></div>
-
-<!--
-(1.5 นาที) เชียงใหม่เป็นจุดยุทธศาสตร์ ถ้าพม่าได้ไว้จะสะสมกำลังมาตีธนบุรีได้ง่าย พระเจ้าตากจึงยกทัพไปตี ระหว่างทางเกิด “กันดารน้ำ” ไพร่พลเริ่มระส่ำ ถ้าขาดน้ำต่อไปจะแพ้ก่อนได้รบ
-
-พระองค์บอกว่าคืนนี้จะทำให้เรียบร้อยเอง ถึงเวลาพระฤกษ์ให้ตั้งศาลบวงสรวงเทพยดาผู้พิทักษ์ขุนเขา วอนขอฝน จากฟ้าโปร่งทั้งวัน เมฆก่อตัวเป็นฝนหนักจนขอนไม้ไหลไปตามทาง ทหารรองน้ำไว้กินใช้ได้
-
-เรื่องแบบนี้ถูกเล่าปากต่อปาก ยิ่งเล่ายิ่งเข้มข้น พอถึงคนที่ 20 อาจกลายเป็นแค่ชี้นิ้วขึ้นฟ้าแล้วฝนก็ลง ผู้คนจึงยอมรับความเป็นกษัตริย์ผู้มีบุญของพระองค์
--->
-
----
-
-<img class="bg-blur" src="/img/s3-2.jpeg" alt="">
-<div class="vignette"></div>
-
-<div class="txt" style="left:120px;right:120px;top:0;bottom:0;justify-content:center;align-items:center;text-align:center;gap:18px">
-  <div class="mega gold" style="font-size:150px">“จะเหาะ”</div>
-  <ul class="bullets" data-a="rise" data-d="450" style="align-self:center;text-align:left">
-    <li>หมกมุ่นวิปัสสนา</li>
-    <li>ขุนนางเก่า: ผิดขนบ</li>
-    <li>ทองด้วง → รัชกาลที่ 1</li>
-  </ul>
-</div>
-
-<div class="credit">ภาพ: กลุ่มลักษณะไทย</div>
-
-<!--
-(1.5 นาที) ช่วงปลายรัชกาล พระองค์แสดงปาฏิหาริย์มากขึ้น เช่น ไปสั่งสอนพระภิกษุเรื่องนั่งสมาธิและกรรมฐาน ในบันทึกของบาทหลวงชาวต่างชาติ พระองค์ทรงหมกมุ่นวิปัสสนาจนพูดถึงขั้นที่จะเหาะได้ เพราะคงมองว่าภาพลักษณ์นี้เสริมความเป็นผู้มีบุญ
-
-แต่ขุนนางกลุ่มอำนาจเก่าที่มีฐานมาตั้งแต่อยุธยามองว่าผิดขนบ ฆราวาสไปสอนพระ ในใจคิดเรื่องเปลี่ยนขั้วอำนาจ เป็นเรื่องอำนาจชัดเจน
-
-ปลายรัชกาลเกิดกบฏพระยาสรรค์ เจ้าพระยาจักรี (ทองด้วง) และเจ้าพระยาสุรสีห์ (บุญมา) ยกทัพกลับจากกัมพูชา ขุนนางเห็นว่าพระเจ้าตาก “วิปลาส” ผิดไปจากราชประเพณี จึงสำเร็จโทษ คำทำนายของซินแสข้อสองเป็นจริง ทองด้วงขึ้นครองราชย์เป็นรัชกาลที่ 1
--->
-
----
-
-<img class="bg-blur" src="/img/s7-1.jpeg" alt="">
-<div class="vignette"></div>
-
-<div class="persp" style="position:absolute;right:150px;top:82px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-12deg;--rx:3deg"><img style="width:400px;height:520px" src="/img/s7-1.jpeg" alt="พระรูปพระเจ้าตากที่วัดหงส์รัตนาราม"></div>
-  </div>
-</div>
-
-<div class="txt" style="left:96px;top:0;bottom:0;justify-content:center;width:560px">
-  <div class="mega" style="font-size:92px">องค์ไร้เศียร</div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>เห็นพระองค์ยืนไร้เศียรที่วัดหงส์</li>
-    <li>ดินเปื้อนพระโลหิต ปั้นเป็นพระรูป</li>
-    <li>ทหาร ตำรวจ ขอพรเรื่องยศ</li>
-  </ul>
-</div>
-
-
-<div class="credit">ภาพ: เพจเที่ยววัด</div>
-
-<!--
-(1.5 นาที) ขณะเคลื่อนพระบรมศพไปวัดอินทาราม ขบวนผ่านวัดหงส์รัตนาราม คนที่ถือพานรองพระโลหิตมองเข้าไปในวัด เห็นพระเจ้าตากยืนอยู่โดยไม่มีพระเศียร ตกใจจนพานหลุดมือ พระโลหิตเปื้อนดิน จึงขุดดินนั้นไปปั้นเป็นพระรูป สร้างศาลไว้ที่วัดหงส์
-
-ต่อมาแม้รัชกาลที่ 1 ก็เสด็จไปงานพระศพเอง ขุนนางหลายคนร้องไห้อาลัย คนรักพระองค์มาตั้งแต่ยุคนั้น
-
-ปัจจุบันศาลที่วัดหงส์เป็นที่ทหารตำรวจไปขอพรเรื่องยศถาบรรดาศักดิ์ มีเรื่องเล่าร่วมสมัยว่านายทหารคนหนึ่งบนแล้วไม่แก้ ป่วยติดเตียง ภรรยาฝันเห็นพระเจ้าตากมาทวง พอพาไปแก้บน ขากลับนายทหารเดินไปขับรถกลับบ้านเอง
--->
-
----
-
-<img class="bg-blur" src="/img/s7-2.jpeg" alt="">
-<div class="vignette"></div>
-
-<div class="persp" style="position:absolute;right:90px;top:70px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-14deg;--rx:3deg"><img style="width:580px;height:380px" src="/img/s7-2.jpeg" alt="พระบรมราชานุสาวรีย์พระเจ้าตากสิน วงเวียนใหญ่"></div>
-  </div>
-</div>
-
-<div class="persp" style="position:absolute;right:40px;bottom:40px">
-  <div data-a="flyR" data-d="900">
-    <div class="tframe card3d" style="--ry:-18deg;--rx:3deg"><img style="width:260px;height:180px" src="/img/s7-3.jpg" alt="ภาพถ่ายเก่าเหตุการณ์กบฏแมนฮัตตัน"></div>
-  </div>
-</div>
-
-<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
-  <div class="mega" style="font-size:88px">วงเวียนใหญ่</div>
-  <ul class="bullets" data-a="rise" data-d="450">
+<div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:460px">
+  <div class="mega">วงเวียนใหญ่</div>
+  <ul class="bullets">
     <li>จอมพล ป. รอดจากกบฏแมนฮัตตัน</li>
-    <li>เร่งสร้างอนุสาวรีย์</li>
-    <li>28 ธ.ค. วางพวงมาลาทุกปี</li>
+    <li>สร้างอนุสาวรีย์วงเวียนใหญ่</li>
+    <li>วันสมเด็จพระเจ้าตากสินมหาราช</li>
   </ul>
 </div>
 
-
-<div class="credit">ภาพ: <a href="https://cbtthailand.dasta.or.th/webapp/relattraction/content/2649/" target="_blank">CBT Thailand (อพท.)</a> · <a href="https://www.matichon.co.th/article/news_1519274" target="_blank">มติชน</a></div>
+<div class="credit">ภาพ: <a href="https://www.matichon.co.th/local/arts-culture/news_2504055" target="_blank">มติชน</a> · <a href="https://www.silpa-mag.com/history/article_76166" target="_blank">ศิลปวัฒนธรรม</a></div>
 
 <!--
-(1.5 นาที) จอมพล ป. พิบูลสงคราม เคารพพระเจ้าตาก ตั้งใจสร้างอนุสาวรีย์ตั้งแต่ราวปี 2480 แต่สงครามโลกครั้งที่ 2 ทำให้แผนพับไป
+เกริ่น: “จากศรัทธา สู่อนุสาวรีย์”
 
-ต่อมาเกิดกบฏแมนฮัตตัน สหรัฐฯ มอบเรือขุดชื่อแมนฮัตตันให้ไทย ระหว่างพิธีรับมอบที่ท่าราชวรดิฐ ทหารเรือกลุ่มหนึ่งจับจอมพล ป. เป็นตัวประกันไปไว้บนเรือหลวงศรีอยุธยา ฝ่ายรัฐบาลส่งเครื่องบินทิ้งระเบิดจนเรือจม แต่จอมพล ป. ว่ายน้ำรอดขึ้นฝั่งที่พระราชวังเดิม ที่ประทับของพระเจ้าตาก และอธิษฐานขอให้รอด
+(1.5 นาที) เรื่องที่ใหญ่ที่สุดในยุคหลังคือ จอมพล ป. พิบูลสงคราม
 
-เมื่อรอดจริงจึงเร่งสร้างอนุสาวรีย์ที่วงเวียนใหญ่ ให้ศาสตราจารย์ศิลป์ พีระศรี ปั้น
+ในกบฏแมนฮัตตัน จอมพล ป. ถูกจับเป็นตัวประกันไว้บนเรือหลวงศรีอยุธยา เรือถูกทิ้งระเบิดจนจม แต่จอมพล ป. รอดขึ้นฝั่งมาได้ หลังอธิษฐานต่อพระเจ้าตาก ณ พระราชวังเดิม
 
-เป็นประเพณีที่พระมหากษัตริย์เสด็จไปวางพวงมาลาในวันพระเจ้าตากสินมหาราช 28 ธันวาคมของทุกปี
+เมื่อรอดจริง จึงเร่งสร้างอนุสาวรีย์พระเจ้าตากสินที่วงเวียนใหญ่ และในยุคนั้นเอง พระองค์ได้รับพระนาม "มหาราช" อย่างเป็นทางการ
 -->
 
 ---
 
-<img class="bg-blur" src="/img/s4-1.jpeg" alt="">
+<Bg src="/img/p17.jpg" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;right:90px;top:162px">
-  <div data-a="flyR" data-d="200">
-    <div class="tframe card3d" style="--ry:-14deg;--rx:3deg"><img style="width:440px;height:360px" src="/img/s4-1.jpeg" alt="จิตรกรรมการรบบนหลังม้า"></div>
+<div class="persp" style="position:absolute;left:120px;top:60px">
+  <div>
+    <div class="tframe"><Pic src="/img/p17.jpg" :w="401" :h="600" label="แผนที่ประเทศไทย / ธงชาติไทย" /></div>
   </div>
 </div>
 
-<div class="txt" style="left:96px;top:0;bottom:0;justify-content:center;width:600px;gap:18px">
-  <div style="display:flex;gap:56px">
-    <div class="stat" data-a="flipUp" data-d="250"><div class="n">33</div><div class="u">ปี</div></div>
-    <div class="stat" data-a="flipUp" data-d="550"><div class="n">7</div><div class="u">เดือน</div></div>
-  </div>
-  <ul class="bullets" data-a="rise" data-d="450">
-    <li>กอบกู้บ้านเมืองที่แตกสลาย</li>
-    <li>ปาฏิหาริย์ที่มีเหตุผลรองรับ</li>
+<div class="txt" style="left:600px;top:0;bottom:0;justify-content:center;width:600px">
+  <div class="stat"><div class="n">7</div><div class="u">เดือน</div></div>
+  <ul class="bullets">
+    <li>กอบกู้บ้านเมืองหลังกรุงศรีฯ แตก</li>
+    <li>ปาฏิหาริย์ที่ไม่ต้องสงสัย</li>
   </ul>
 </div>
 
-<div class="credit">ภาพ: เพจ 2483 Reenactment Group</div>
+<div class="credit">ภาพ: FB ประวัติศาสตร์ชาติไทย</div>
 
 <!--
-(1-2 นาที) ปาฏิหาริย์ที่สำคัญที่สุดของพระองค์คืออะไร ในวันที่บ้านเมืองแตกฉานซ่านเซ็น ชายหนุ่มวัย 33 ปี ใช้เวลาเพียง 7 เดือนกอบกู้บ้านเมือง ประเทศไทยจึงอยู่รอดมาได้ถึงทุกวันนี้
+เกริ่น: “เกิดขึ้นเอง… หรือถูกสร้างขึ้น?”
 
-ไม่แปลกที่ผู้คนเคารพนับถือและเสริมเรื่องปาฏิหาริย์มากมายไว้ในพระชนม์ชีพ พระราชสมัญญา “มหาราช” ก็ถวายกันภายหลัง ในยุคจอมพล ป.
+(1 นาที) กลับมาที่คำถามตอนต้น ปาฏิหาริย์เหล่านี้ เกิดขึ้นเอง หรือถูกสร้างขึ้น
 
-ปาฏิหาริย์ของพระเจ้าตาก ไม่ว่าจะ “สร้าง” หรือ “ถูกสร้าง” ไม่ใช่ปาฏิหาริย์ไร้เหตุผล แต่มีเหตุผลรองรับ และเป็นคุณต่อแผ่นดินเสมอ
+ตาลขด คลื่นสงบ ฝนตก องค์ไร้เศียร บางเรื่องอาจจริง บางเรื่องอาจถูกสร้างขึ้น
+
+แต่มีเรื่องหนึ่งที่ไม่ต้องสงสัยเลย ในวันที่กรุงศรีอยุธยาแตก บ้านเมืองแตกเป็นเสี่ยง พระองค์ใช้เวลาเพียง 7 เดือนกอบกู้บ้านเมืองกลับมา และทำให้ประเทศไทยยังอยู่มาได้จนถึงวันนี้
+
+นั่นคือปาฏิหาริย์ที่สำคัญที่สุดของพระเจ้าตาก
 -->
 
 ---
 
-<img class="bg-blur" src="/img/s8-1.jpeg" alt="">
+<Bg src="/img/p18.jpg" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;left:110px;top:140px">
-  <div data-a="flyL" data-d="200">
-    <div class="tframe card3d" style="--ry:14deg;--rx:3deg"><img style="width:440px;height:440px" src="/img/s8-1.jpeg" alt="พระบรมราชานุสาวรีย์สมเด็จพระเจ้าตากสินมหาราช"></div>
+<div class="persp" style="position:absolute;left:40px;top:193px">
+  <div>
+    <div class="tframe"><Pic src="/img/p18.jpg" :w="620" :h="334" label="พระบรมราชานุสาวรีย์พระเจ้าตากสิน" /></div>
   </div>
 </div>
 
-<div class="txt" style="left:640px;top:0;bottom:0;justify-content:center;width:600px">
-  <div class="mega" style="font-size:56px;color:var(--soft)" data-a="rise" data-d="450">ปาฏิหาริย์</div>
-  <div class="mega gold" style="font-size:132px;white-space:nowrap;margin-top:-8px" data-a="rise" data-d="650">พระเจ้าตาก</div>
+<div class="txt" style="left:700px;top:0;bottom:0;justify-content:center;width:540px">
+  <div class="mega" style="font-size:56px;color:var(--soft)">ปาฏิหาริย์</div>
+  <div class="mega gold" style="font-size:132px;white-space:nowrap;margin-top:-8px">พระเจ้าตาก</div>
 </div>
 
-
-<div class="credit">ภาพ: <a href="https://cbtthailand.dasta.or.th/webapp/relattraction/content/2649/" target="_blank">CBT Thailand (อพท.)</a></div>
+<div class="credit">ภาพ: FB Teerapong Sanguoyanyi</div>
 
 <!--
-กล่าวขอบคุณผู้ฟัง แล้วเปิดรับคำถามและข้อคิดเห็น
+(30 วินาที) ขอบคุณครับ
 -->

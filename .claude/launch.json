@@ -4,8 +4,22 @@
     {
       "name": "slidev",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["slidev", "--port", "3030"],
+      "runtimeArgs": [
+        "slidev",
+        "--port",
+        "3030"
+      ],
       "port": 3030
+    },
+    {
+      "name": "slidev-check",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "slidev",
+        "--port",
+        "3031"
+      ],
+      "port": 3031
     }
   ]
 }
