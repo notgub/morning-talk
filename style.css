@@ -143,3 +143,6 @@
 .ph-label { font-size: 26px; line-height: 1.4; color: var(--cream); }
 .ph-file { font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: rgba(212,175,106,.85); }
 .slidev-layout { background: radial-gradient(ellipse at 30% 40%, #2a2019 0%, var(--night) 70%); }
+
+/* ---------- page heading: gold ---------- */
+.title { color: var(--gold); }

@@ -22,7 +22,7 @@ defaults:
 
 <div class="txt" style="left:96px;top:0;bottom:0;justify-content:center;width:640px">
   <div class="mega" style="font-size:56px;color:var(--soft)">ปาฏิหาริย์</div>
-  <div class="mega gold" style="font-size:132px;white-space:nowrap;margin-top:-8px">พระเจ้าตาก</div>
+  <div class="mega title" style="font-size:132px;white-space:nowrap;margin-top:-8px">พระเจ้าตาก</div>
 </div>
 
 <div class="credit">ภาพ: <a href="https://cbtthailand.dasta.or.th/webapp/relattraction/content/2649/" target="_blank">CBT Thailand (อพท.)</a></div>
@@ -49,11 +49,11 @@ defaults:
 </div>
 
 <div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
-  <div class="mega">เด็กชายสิน</div>
+  <div class="mega title">เด็กชายสิน</div>
   <ul class="bullets">
-    <li>ลูกครึ่งจีน–ไทย ธรรมดาคนหนึ่ง</li>
-    <li>ดื้อจนถูกผูกกับเสาท่าน้ำ</li>
-    <li>น้ำขึ้น เสาหลุดลอย… แต่รอด</li>
+    <li>ลูกครึ่งจีน ไทย</li>
+    <li>ถูกผูกกับเสาท่าน้ำ</li>
+    <li>น้ำขึ้น เสาหลุด รอด</li>
   </ul>
 </div>
 
@@ -81,7 +81,7 @@ defaults:
 </div>
 
 <div class="txt" style="left:780px;top:0;bottom:0;justify-content:center;width:450px">
-  <div class="mega">คำทำนาย</div>
+  <div class="mega title">คำทำนาย</div>
   <ul class="bullets">
     <li>บวชเป็นพระสิน</li>
     <li>พบเพื่อนพระ “ทองด้วง”</li>
@@ -118,7 +118,7 @@ defaults:
 </div>
 
 <div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
-  <div class="mega">กรุงแตก</div>
+  <div class="mega title">กรุงแตก</div>
   <ul class="bullets">
     <li>นายสินกลายเป็น “พระยาตาก”</li>
     <li>รู้ว่าต้านพม่าไม่ไหว</li>
@@ -142,7 +142,7 @@ defaults:
 <div class="vignette"></div>
 
 <div class="txt" style="left:80px;right:80px;top:0;bottom:0;justify-content:center;align-items:center;text-align:center">
-  <div class="mega gold" style="font-size:96px">ขุนนาง… หรือ “เจ้า”?</div>
+  <div class="mega title" style="font-size:96px">“ตั้งตนเป็นเจ้า”</div>
   <ul class="bullets" style="align-self:center;text-align:left">
     <li>เป็นแค่ขุนนาง คนไม่ยำเกรง</li>
     <li>รวบรวมกำลังได้ยาก</li>
@@ -174,7 +174,7 @@ defaults:
 </div>
 
 <div class="txt" style="left:760px;top:0;bottom:0;justify-content:center;width:470px">
-  <div class="mega">ตาลขด</div>
+  <div class="mega title">ตาลขด</div>
   <ul class="bullets">
     <li>ทันทีที่ประกาศตนเป็น “เจ้าตาก”</li>
     <li>พายุบิดต้นตาลเป็นเกลียว</li>
@@ -211,7 +211,7 @@ defaults:
 </div>
 
 <div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:480px">
-  <div class="mega">พระสุบิน</div>
+  <div class="mega title">พระสุบิน</div>
   <ul class="bullets">
     <li>ฝัน: “ไปสร้างเมืองที่ใหม่”</li>
     <li>อยุธยาบอบช้ำ ข้าศึกรู้ทาง</li>
@@ -243,7 +243,7 @@ defaults:
 <div class="vignette"></div>
 
 <div class="txt" style="left:80px;right:80px;top:0;bottom:0;justify-content:center;align-items:center;text-align:center">
-  <div class="mega">กษัตริย์สามัญชน</div>
+  <div class="mega title">กษัตริย์สามัญชน</div>
   <ul class="bullets" style="align-self:center;text-align:left">
     <li>ไม่มี “เลือดสีน้ำเงิน” อย่างกษัตริย์อยุธยา</li>
     <li>อ้างความเป็นสมมติเทพไม่ได้</li>
@@ -283,10 +283,10 @@ defaults:
 </div>
 
 <div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:460px">
-  <div class="mega">คลื่นสงบ</div>
+  <div class="mega title">คลื่นสงบ</div>
   <ul class="bullets">
     <li>นครศรีธรรมราชแข็งเมือง</li>
-    <li>ยกทัพเรือ… เจอพายุ เรือแตก</li>
+    <li>ยกทัพเรือ เจอพายุ เรือแตก</li>
     <li>อธิษฐานจบ คลื่นสงบทันที</li>
     <li>ทหารเชื่อ: “สั่งฟ้าได้”</li>
   </ul>
@@ -318,12 +318,11 @@ defaults:
 </div>
 
 <div class="txt" style="left:740px;top:0;bottom:0;justify-content:center;width:480px">
-  <div class="mega">เรียกฝน</div>
+  <div class="mega title">เรียกฝน</div>
   <ul class="bullets">
     <li>ยกทัพตีเชียงใหม่</li>
     <li>กลางป่า ทัพขาดน้ำ</li>
     <li>ตั้งศาล อธิษฐานขอฝน</li>
-    <li>ฟ้าโปร่ง… ฝนตกหนัก</li>
   </ul>
 </div>
 
@@ -355,11 +354,11 @@ defaults:
 </div>
 
 <div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:500px">
-  <div class="mega gold" style="font-size:130px">“จะเหาะ”</div>
+  <div class="mega title" style="font-size:130px">วิปลาส</div>
   <ul class="bullets">
     <li>ต้องพิสูจน์ “บุญ” ไม่หยุด</li>
     <li>บำเพ็ญกรรมฐาน เชื่อว่าเหาะได้</li>
-    <li>ขุนนางเก่า: “ผิดขนบ” “วิปลาส”</li>
+    <li>ขุนนางเก่ามองว่าผิดประเพณี ไม่ถูกขนบ</li>
   </ul>
 </div>
 
@@ -379,17 +378,22 @@ defaults:
 
 ---
 
-<Bg src="/img/p12.jpg" />
+<Bg src="/img/p12.jpeg" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;left:80px;top:50px">
+<div class="persp" style="position:absolute;left:50px;top:140px">
   <div>
-    <div class="tframe"><Pic src="/img/p12.jpg" :w="477" :h="620" label="เจ้าพระยาจักรี (ทองด้วง)" /></div>
+    <div class="tframe"><Pic src="/img/p12.jpeg" :w="402" :h="440" label="กบฏ: ขุนนางถูกจับกุม" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;left:468px;top:140px">
+  <div>
+    <div class="tframe"><Pic src="/img/p12-b.jpg" :w="291" :h="440" label="เจ้าพระยาจักรี (ทองด้วง)" /></div>
   </div>
 </div>
 
-<div class="txt" style="left:640px;top:0;bottom:0;justify-content:center;width:560px">
-  <div class="mega">เพื่อนเก่า</div>
+<div class="txt" style="left:810px;top:0;bottom:0;justify-content:center;width:420px">
+  <div class="mega title">เกิดกบฏ</div>
   <ul class="bullets">
     <li>กบฏพระยาสรรค์</li>
     <li>เจ้าพระยาจักรี (ทองด้วง) กลับมา</li>
@@ -397,7 +401,7 @@ defaults:
   </ul>
 </div>
 
-<div class="credit">ภาพ: FB มูลนิธิอนุรักษ์โบราณสถานในพระราชวังเดิม</div>
+<div class="credit">ภาพ: FB มูลนิธิอนุรักษ์โบราณสถานในพระราชวังเดิม (ซ้าย)</div>
 
 <!--
 เกริ่น: “คำทำนายกลับมา”
@@ -416,14 +420,24 @@ defaults:
 <Bg src="/img/p13.webp" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;left:0;right:0;top:40px;display:flex;justify-content:center">
+<div class="persp" style="position:absolute;left:144px;top:40px">
   <div>
     <div class="tframe"><Pic src="/img/p13.webp" :w="649" :h="470" label="ป้อมวิชัยประสิทธิ์" /></div>
   </div>
 </div>
+<div class="persp" style="position:absolute;left:823px;top:40px">
+  <div>
+    <div class="tframe"><Pic src="/img/p13-b.jpg" :w="287" :h="230" label="ภาพวาด: การสำเร็จโทษด้วยท่อนจันทน์" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;left:823px;top:290px">
+  <div>
+    <div class="tframe"><Pic src="/img/p13-c.jpeg" :w="313" :h="220" label="ภาพวาด: การประหาร" /></div>
+  </div>
+</div>
 
 <div class="txt" style="left:80px;right:80px;bottom:70px;align-items:center;text-align:center">
-  <div class="mega" style="font-size:72px">ป้อมวิชัยประสิทธิ์</div>
+  <div class="mega title" style="font-size:72px">สําเร็จโทษ</div>
 </div>
 
 <div class="credit">ภาพ: <a href="https://www.thairath.co.th/lifestyle/travel/thaitravel/1235531" target="_blank">ไทยรัฐ</a></div>
@@ -439,14 +453,19 @@ defaults:
 <Bg src="/img/p14.jpg" />
 <div class="vignette"></div>
 
-<div class="persp" style="position:absolute;right:40px;top:135px">
+<div class="persp" style="position:absolute;right:40px;top:50px">
   <div>
-    <div class="tframe"><Pic src="/img/p14.jpg" :w="600" :h="450" label="หุ่นดินพระเจ้าตาก วัดหงส์รัตนาราม" /></div>
+    <div class="tframe"><Pic src="/img/p14.jpg" :w="440" :h="330" label="หุ่นดินพระเจ้าตาก วัดหงส์รัตนาราม" /></div>
+  </div>
+</div>
+<div class="persp" style="position:absolute;right:40px;top:400px">
+  <div>
+    <div class="tframe"><Pic src="/img/p15.jpg" :w="440" :h="231" label="ทหาร ตำรวจไหว้ศาลพระเจ้าตาก วัดหงส์" /></div>
   </div>
 </div>
 
 <div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:540px">
-  <div class="mega" style="font-size:96px;white-space:nowrap">ดินเปื้อนเลือด</div>
+  <div class="mega title" style="font-size:96px;white-space:nowrap">ดินเปื้อนเลือด</div>
   <ul class="bullets">
     <li>ขุนนางเห็นท่าน “ไร้พระเศียร”</li>
     <li>พานหลุดมือ เลือดเปื้อนดิน</li>
@@ -454,7 +473,7 @@ defaults:
   </ul>
 </div>
 
-<div class="credit">ภาพ: FB เกร็ดประวัติศาสตร์ v 2</div>
+<div class="credit">ภาพ: FB เกร็ดประวัติศาสตร์ v 2 · <a href="https://www.silpa-mag.com/culture/article_56568" target="_blank">ศิลปวัฒนธรรม</a></div>
 
 <!--
 เกริ่น: “แต่เรื่องยังไม่จบ”
@@ -466,36 +485,6 @@ defaults:
 เขาตกใจจนพานหลุดมือ พระโลหิตหกเปื้อนดิน
 
 ขุนนางคนนั้นเก็บดินเปื้อนเลือดมาปั้นเป็นพระรูปพระเจ้าตาก แล้วสร้างศาลไว้ที่วัดหงส์ ซึ่งยังอยู่มาจนทุกวันนี้
--->
-
----
-
-<Bg src="/img/p15.jpg" />
-<div class="vignette"></div>
-
-<div class="persp" style="position:absolute;left:40px;top:177px">
-  <div>
-    <div class="tframe"><Pic src="/img/p15.jpg" :w="700" :h="367" label="ทหาร ตำรวจไหว้ศาลพระเจ้าตาก วัดหงส์" /></div>
-  </div>
-</div>
-
-<div class="txt" style="left:780px;top:0;bottom:0;justify-content:center;width:450px">
-  <div class="mega" style="font-size:92px;white-space:nowrap">ศาลวัดหงส์</div>
-  <ul class="bullets">
-    <li>ทหาร ตำรวจ มาขอพร</li>
-    <li>บนแล้วไม่แก้… ป่วยหนัก</li>
-    <li>ภรรยาฝันเห็นท่านมาทวง</li>
-  </ul>
-</div>
-
-<div class="credit">ภาพ: <a href="https://www.silpa-mag.com/culture/article_56568" target="_blank">ศิลปวัฒนธรรม</a></div>
-
-<!--
-เกริ่น: “ปาฏิหาริย์ไม่เคยจบ”
-
-(1 นาที) หลังสวรรคต รัชกาลที่ 1 จัดงานพระบรมศพอย่างยิ่งใหญ่ และศาลที่วัดหงส์ก็กลายเป็นศูนย์รวมศรัทธา โดยเฉพาะทหารและตำรวจที่เชื่อว่ามาไหว้แล้วจะก้าวหน้า
-
-มีเรื่องเล่าว่า นายทหารคนหนึ่งบนไว้แล้วไม่แก้บน จนป่วยหนัก ภรรยาฝันเห็นพระเจ้าตากมาทวงสัญญา พอแก้บน นายทหารก็หายป่วยอย่างน่าอัศจรรย์
 -->
 
 ---
@@ -520,7 +509,7 @@ defaults:
 </div>
 
 <div class="txt" style="left:80px;top:0;bottom:0;justify-content:center;width:460px">
-  <div class="mega">วงเวียนใหญ่</div>
+  <div class="mega title">วงเวียนใหญ่</div>
   <ul class="bullets">
     <li>จอมพล ป. รอดจากกบฏแมนฮัตตัน</li>
     <li>สร้างอนุสาวรีย์วงเวียนใหญ่</li>
@@ -542,39 +531,6 @@ defaults:
 
 ---
 
-<Bg src="/img/p17.jpg" />
-<div class="vignette"></div>
-
-<div class="persp" style="position:absolute;left:120px;top:60px">
-  <div>
-    <div class="tframe"><Pic src="/img/p17.jpg" :w="401" :h="600" label="แผนที่ประเทศไทย / ธงชาติไทย" /></div>
-  </div>
-</div>
-
-<div class="txt" style="left:600px;top:0;bottom:0;justify-content:center;width:600px">
-  <div class="stat"><div class="n">7</div><div class="u">เดือน</div></div>
-  <ul class="bullets">
-    <li>กอบกู้บ้านเมืองหลังกรุงศรีฯ แตก</li>
-    <li>ปาฏิหาริย์ที่ไม่ต้องสงสัย</li>
-  </ul>
-</div>
-
-<div class="credit">ภาพ: FB ประวัติศาสตร์ชาติไทย</div>
-
-<!--
-เกริ่น: “เกิดขึ้นเอง… หรือถูกสร้างขึ้น?”
-
-(1 นาที) กลับมาที่คำถามตอนต้น ปาฏิหาริย์เหล่านี้ เกิดขึ้นเอง หรือถูกสร้างขึ้น
-
-ตาลขด คลื่นสงบ ฝนตก องค์ไร้เศียร บางเรื่องอาจจริง บางเรื่องอาจถูกสร้างขึ้น
-
-แต่มีเรื่องหนึ่งที่ไม่ต้องสงสัยเลย ในวันที่กรุงศรีอยุธยาแตก บ้านเมืองแตกเป็นเสี่ยง พระองค์ใช้เวลาเพียง 7 เดือนกอบกู้บ้านเมืองกลับมา และทำให้ประเทศไทยยังอยู่มาได้จนถึงวันนี้
-
-นั่นคือปาฏิหาริย์ที่สำคัญที่สุดของพระเจ้าตาก
--->
-
----
-
 <Bg src="/img/p18.jpg" />
 <div class="vignette"></div>
 
@@ -586,7 +542,7 @@ defaults:
 
 <div class="txt" style="left:700px;top:0;bottom:0;justify-content:center;width:540px">
   <div class="mega" style="font-size:56px;color:var(--soft)">ปาฏิหาริย์</div>
-  <div class="mega gold" style="font-size:132px;white-space:nowrap;margin-top:-8px">พระเจ้าตาก</div>
+  <div class="mega title" style="font-size:132px;white-space:nowrap;margin-top:-8px">พระเจ้าตาก</div>
 </div>
 
 <div class="credit">ภาพ: FB Teerapong Sanguoyanyi</div>
